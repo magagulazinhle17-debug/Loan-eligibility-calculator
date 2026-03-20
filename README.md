@@ -13,6 +13,7 @@ A web application that helps users check whether they qualify for a loan based o
  -Javascript
 
 Live demo
+[Explore the Deployed Site](https://loan-calculator-c0be08.netlify.app)
 
 What i learnt
 -How to implement business logic in Javascript
